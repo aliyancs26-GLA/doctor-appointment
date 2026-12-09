@@ -1,0 +1,6 @@
+{
+  "name": "Serene Health Clinic — Doctor Appointment Booking System",
+  "description": "Patient scheduling portal and reception staff console for viewing clinic availability, booking or cancelling doctor appointments, and preparing visits with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
